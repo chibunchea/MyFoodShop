@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Food Shop</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand"><div class="logo" id="logo"></div><span id="name"></span></div>
+    <div><button class="btn glass" id="theme" type="button" aria-label="Dark mode">🌙</button>
+    <button class="btn glass" id="lang" type="button">ខ្មែរ</button></div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="rise">
+      <span class="pill" data-t="badge"></span>
+      <h1 data-t="title"></h1>
+      <p data-t="sub"></p>
+      <a class="btn gold" href="#menu" data-t="order"></a>
+    </div>
+    <div class="photo round float" id="hero"></div>
+  </div>
+</section>
+
+<section class="wrap features">
+  <div><span>🌿</span><strong data-t="f1"></strong></div>
+  <div><span>🛵</span><strong data-t="f2"></strong></div>
+  <div><span>👩‍🍳</span><strong data-t="f3"></strong></div>
+</section>
+
+<section class="wrap" id="menu">
+  <h2 data-t="menu"></h2>
+  <div class="tabs" id="tabs"></div>
+  <div class="grid" id="items"></div>
+</section>
+
+<section class="wrap contact">
+  <div class="info"><span>📍</span><h3 data-t="where"></h3><p id="address"></p></div>
+  <div class="info"><span>🕗</span><h3 data-t="hours"></h3><p id="opening"></p></div>
+  <div class="info"><span>📞</span><h3 data-t="call"></h3><p id="tel"></p></div>
+</section>
+
+<section class="wrap">
+  <div class="chat">
+    <h2 data-t="ask"></h2>
+    <a class="btn gold" id="chat" target="_blank" rel="noopener" data-t="chat"></a>
+  </div>
+</section>
+
+<footer><p class="wrap" id="info"></p></footer>
+<div id="cartbar"><button class="btn gold" id="open" type="button"></button></div>
+
+<dialog id="cart">
+  <h2 data-t="cart"></h2>
+  <div id="lines"></div>
+  <form id="form">
+    <input id="cname" required>
+    <input id="phone" type="tel" required>
+    <textarea id="addr" rows="2" required></textarea>
+    <div class="row">
+      <button type="button" class="btn light" id="close" data-t="close"></button>
+      <button class="btn" data-t="send"></button>
+    </div>
+    <p id="status" role="status"></p>
+  </form>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
